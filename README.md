@@ -1,2 +1,18 @@
-# Customer-Churn-Prediction
-Customer Churn Prediction project using Machine Learning and Logistic Regression. Built with Python, Pandas, Scikit-learn, and Streamlit to predict customer behavior and analyze churn with around 81% accuracy.
+# Customer Churn Prediction
+
+This project predicts customer churn using Machine Learning and Logistic Regression.
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+
+## Accuracy
+- 81% Accuracy
+
+## Features
+- Customer churn prediction
+- Machine learning model
+- Data visualization
+- Streamlit web app
